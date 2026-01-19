@@ -1,0 +1,20 @@
+{
+  "name": "notification-system",
+  "version": "1.0.0",
+  "description": "E-commerce notification system with design patterns",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js",
+    "db:init": "node src/scripts/initDb.js"
+  },
+  "keywords": ["notification", "ecommerce", "design-patterns"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.1"
+  }
+}
